@@ -4117,9 +4117,9 @@
     {
         "id": "677fb756cbb4360f",
         "type": "subflow:85e13a6e48f6a1c3",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 90,
+        "x": 110,
         "y": 80,
         "wires": [
             []
@@ -4128,18 +4128,18 @@
     {
         "id": "e725dacd17f2954a",
         "type": "subflow:65d5e45697fed99a",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 90,
+        "x": 110,
         "y": 120,
         "wires": []
     },
     {
         "id": "036b5f87f876e931",
         "type": "subflow:7062e6f741533eb2",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 70,
+        "x": 90,
         "y": 260,
         "wires": [
             []
@@ -4148,9 +4148,9 @@
     {
         "id": "a6b1bd7694b9c9ac",
         "type": "subflow:d0a39641213352a7",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 70,
+        "x": 90,
         "y": 220,
         "wires": [
             []
@@ -4159,9 +4159,9 @@
     {
         "id": "a1b54857a0c26621",
         "type": "subflow:b30b4cf6837f20a7",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 80,
+        "x": 100,
         "y": 300,
         "wires": [
             []
@@ -4170,9 +4170,9 @@
     {
         "id": "e388909407d1e446",
         "type": "subflow:da6577bfc4038dbb",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 80,
+        "x": 100,
         "y": 340,
         "wires": [
             []
@@ -4181,9 +4181,9 @@
     {
         "id": "9f164c2dd989dd6f",
         "type": "subflow:a9570576c6d79609",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 290,
+        "x": 310,
         "y": 220,
         "wires": [
             []
@@ -4192,9 +4192,9 @@
     {
         "id": "f2ed2c1dfc657cca",
         "type": "subflow:5904ee94d99998b2",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 300,
+        "x": 320,
         "y": 260,
         "wires": [
             []
@@ -4203,9 +4203,9 @@
     {
         "id": "7d191762d10b25c3",
         "type": "subflow:60de16a0fefb7ace",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 290,
+        "x": 310,
         "y": 300,
         "wires": [
             []
@@ -4214,7 +4214,7 @@
     {
         "id": "99b985c6d10e4c57",
         "type": "subflow:c70964ba34544694",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
         "env": [
             {
@@ -4223,7 +4223,7 @@
                 "type": "str"
             }
         ],
-        "x": 290,
+        "x": 310,
         "y": 340,
         "wires": [
             []
@@ -4232,9 +4232,9 @@
     {
         "id": "3abd9b2b0fd9f9ed",
         "type": "subflow:3aaeb350dea9a1f1",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 310,
+        "x": 330,
         "y": 380,
         "wires": [
             []
@@ -4243,9 +4243,9 @@
     {
         "id": "4a16563387a4c014",
         "type": "subflow:7d1e49e9a2f7337a",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 610,
+        "x": 630,
         "y": 80,
         "wires": [
             []
@@ -4254,9 +4254,9 @@
     {
         "id": "71cd7e9d4614bc4b",
         "type": "subflow:973db1310fdebc19",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 90,
+        "x": 110,
         "y": 520,
         "wires": [
             []
@@ -4265,9 +4265,9 @@
     {
         "id": "2919c812e437c739",
         "type": "subflow:162e81fc107019c0",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 90,
+        "x": 110,
         "y": 560,
         "wires": [
             []
@@ -4276,9 +4276,9 @@
     {
         "id": "5115041e2d80cee4",
         "type": "subflow:8d72584ecbd0d019",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 310,
+        "x": 330,
         "y": 420,
         "wires": [
             []
@@ -4287,57 +4287,57 @@
     {
         "id": "feeb53a74fc7c359",
         "type": "comment",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "Use 'start node' and 'finish node' to define a new node.",
         "info": "",
-        "x": 220,
+        "x": 240,
         "y": 40,
         "wires": []
     },
     {
         "id": "3dd6eba0d907050e",
         "type": "comment",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "Design your interface wiring UI nodes between the start & finish nodes.",
         "info": "",
-        "x": 270,
+        "x": 290,
         "y": 180,
         "wires": []
     },
     {
         "id": "0530435dac1f862a",
         "type": "comment",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "Organize your UI into tabs with the tab node.",
         "info": "",
-        "x": 730,
+        "x": 750,
         "y": 40,
         "wires": []
     },
     {
         "id": "b70c68b8740b96fc",
         "type": "comment",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "Create repeating groups; (only label, field, selectbox, checkbox. & spinner)",
         "info": "",
-        "x": 280,
+        "x": 300,
         "y": 480,
         "wires": []
     },
     {
         "id": "8f8fa30ef736679c",
         "type": "comment",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "Use templates to code your node's behaviors.",
         "info": "",
-        "x": 730,
+        "x": 750,
         "y": 180,
         "wires": []
     },
     {
         "id": "300f0735525d0102",
         "type": "inject",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
         "props": [
             {
@@ -4355,8 +4355,8 @@
         "topic": "",
         "payload": "",
         "payloadType": "date",
-        "x": 640,
-        "y": 360,
+        "x": 660,
+        "y": 400,
         "wires": [
             [
                 "d28fcd585276f2b8"
@@ -4366,7 +4366,7 @@
     {
         "id": "d28fcd585276f2b8",
         "type": "subflow:85e13a6e48f6a1c3",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
         "env": [
             {
@@ -4425,8 +4425,8 @@
                 "type": "str"
             }
         ],
-        "x": 850,
-        "y": 360,
+        "x": 870,
+        "y": 400,
         "wires": [
             [
                 "ace7471c4689165d"
@@ -4436,16 +4436,16 @@
     {
         "id": "40046e3c0a327112",
         "type": "subflow:65d5e45697fed99a",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 990,
-        "y": 420,
+        "x": 1010,
+        "y": 460,
         "wires": []
     },
     {
         "id": "ace7471c4689165d",
         "type": "subflow:7062e6f741533eb2",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
         "env": [
             {
@@ -4474,8 +4474,8 @@
                 "type": "str"
             }
         ],
-        "x": 1010,
-        "y": 360,
+        "x": 1030,
+        "y": 400,
         "wires": [
             [
                 "f7c03cbde7e9de62"
@@ -4485,17 +4485,17 @@
     {
         "id": "c1fd7ca5c1059b98",
         "type": "comment",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "Invoke to create an example node definition",
         "info": "",
-        "x": 730,
-        "y": 320,
+        "x": 750,
+        "y": 360,
         "wires": []
     },
     {
         "id": "11b1fb0b3f0c08b9",
         "type": "template",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "nodemaker.html",
         "field": "nodemakerhtml",
         "fieldType": "msg",
@@ -4503,7 +4503,7 @@
         "syntax": "mustache",
         "template": "<style>\n    {{{customcss}}}\n</style>\n<script type=\"text/html\" data-template-name=\"{{node_name}}\">\n    {{{inc_node_name}}}\n    <div id=\"node-props\" style=\"width: {{row_width}}px;\">\n        {{{edit_dialog}}}\n    </div><!--node-props-->\n</script>\n\n<script type=\"text/html\" data-help-name=\"{{node_name}}\">\n    {{{helpdetails}}}\n</script>\n\n<script type=\"text/javascript\">\n    RED.nodes.registerType('{{node_name}}', {\n        category: '{{node_category}}',\n        {{#node_palettelabel.length}}\n        paletteLabel: '{{node_palettelabel}}',\n        {{/node_palettelabel.length}}        \n        color: '{{node_color}}',\n        defaults: {\n            name: {value:\"\"},\n            {{{defaults}}}\n        },\n        inputs: {{numinputs}},\n        outputs: {{numoutputs}},\n        icon: \"font-awesome/fa-{{{node_icon}}}\",\n        label: function() {\n            return this.name || \"{{node_name}}\";\n        },\n        labelStyle: function() {\n            return this.name ? \"node_label_italic\" : \"\";\n        },\n        oneditprepare: function() {\n            {{{oneditprepare}}}\n        },\n        oneditresize: function() {\n            {{{oneditresize}}}        \n        },\n        oneditsave: function() {\n            {{{oneditsave}}}\n        },\n        oneditcancel: function() {\n            {{{oneditcancel}}}\n        }\n    });\n    {{{othercode}}}\n</script>\n",
         "output": "str",
-        "x": 820,
+        "x": 840,
         "y": 220,
         "wires": [
             []
@@ -4512,7 +4512,7 @@
     {
         "id": "75ad4d90b1a97b9c",
         "type": "template",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "nodemaker.js",
         "field": "nodemakerjs",
         "fieldType": "msg",
@@ -4520,7 +4520,7 @@
         "syntax": "mustache",
         "template": "module.exports = function(RED) {\n    function {{node_name}}(config) {\n        RED.nodes.createNode(this,config);\n        var node = this;\n        {{{runtimecode}}}\n    }\n    RED.nodes.registerType('{{node_name}}', {{node_name}});\n{{{modulecode}}}\n}",
         "output": "str",
-        "x": 810,
+        "x": 830,
         "y": 260,
         "wires": [
             []
@@ -4529,7 +4529,7 @@
     {
         "id": "f90dfc43615618b4",
         "type": "template",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "runtimecode",
         "field": "runtimecode",
         "fieldType": "msg",
@@ -4537,8 +4537,8 @@
         "syntax": "mustache",
         "template": "node.on('input', function(msg) {\n    msg.payload = \"{{node_name}}\";\n    node.send(msg);\n});",
         "output": "str",
-        "x": 810,
-        "y": 420,
+        "x": 830,
+        "y": 460,
         "wires": [
             [
                 "40046e3c0a327112"
@@ -4548,7 +4548,7 @@
     {
         "id": "eb56b1f2bff50aa7",
         "type": "template",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "runtimecode",
         "field": "runtimecode",
         "fieldType": "msg",
@@ -4556,7 +4556,7 @@
         "syntax": "mustache",
         "template": "node.on('input', function(msg) {\n    msg.payload = \"{{node_name}}\";\n    node.send(msg);\n});",
         "output": "str",
-        "x": 630,
+        "x": 650,
         "y": 260,
         "wires": [
             []
@@ -4565,9 +4565,9 @@
     {
         "id": "a3b93925ea64a640",
         "type": "subflow:7996feeba4e5f327",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 80,
+        "x": 100,
         "y": 380,
         "wires": [
             []
@@ -4576,9 +4576,9 @@
     {
         "id": "05ee1cee1d2cdd54",
         "type": "subflow:9771d13dd19bf60f",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 630,
+        "x": 650,
         "y": 220,
         "wires": [
             []
@@ -4587,14 +4587,31 @@
     {
         "id": "f7c03cbde7e9de62",
         "type": "subflow:9771d13dd19bf60f",
-        "z": "fa039591fddc0902",
+        "z": "f7e0b3f0651c30d4",
         "name": "",
-        "x": 630,
-        "y": 420,
+        "x": 650,
+        "y": 460,
         "wires": [
             [
                 "f90dfc43615618b4"
             ]
+        ]
+    },
+    {
+        "id": "89e2105096744495",
+        "type": "template",
+        "z": "f7e0b3f0651c30d4",
+        "name": "modulecode",
+        "field": "modulecode",
+        "fieldType": "msg",
+        "format": "javascript",
+        "syntax": "mustache",
+        "template": "// Module code",
+        "output": "str",
+        "x": 650,
+        "y": 300,
+        "wires": [
+            []
         ]
     }
 ]
