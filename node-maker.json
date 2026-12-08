@@ -3587,7 +3587,7 @@
         "y": 340,
         "wires": [
             [
-                "c0de11c0de11c0de"
+                "43b6b50718414f9f"
             ],
             [
                 "0c85d78ee708d905"
@@ -4594,25 +4594,6 @@
         "wires": [
             [
                 "f90dfc43615618b4"
-            ]
-        ]
-    },
-    {
-        "id": "c0de11c0de11c0de",
-        "type": "template",
-        "z": "65d5e45697fed99a",
-        "name": "modulecode",
-        "field": "modulecode",
-        "fieldType": "msg",
-        "format": "javascript",
-        "syntax": "javascript",
-        "template": "",
-        "output": "str",
-        "x": 200,
-        "y": 400,
-        "wires": [
-            [
-                "43b6b50718414f9f"
             ]
         ]
     }
