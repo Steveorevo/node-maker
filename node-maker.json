@@ -4605,7 +4605,7 @@
         "field": "modulecode",
         "fieldType": "msg",
         "format": "javascript",
-        "syntax": "mustache",
+        "syntax": "plain",
         "template": "// Module code",
         "output": "str",
         "x": 650,
