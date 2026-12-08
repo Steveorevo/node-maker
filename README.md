@@ -131,12 +131,13 @@ You can include the pre-built template nodes that come with the Node Maker flow 
 * nodemakerhtml - A template for your node's HTML file, see [Creating Nodes - HTML File documentation](https://nodered.org/docs/creating-nodes/node-html).
 * nodemakerjs - A template for your node's JavaScript file, see [Creating Nodes - JavaScript File documentation](https://nodered.org/docs/creating-nodes/node-js).
 * runtimecode - An optional runtimecode template that can be used in lieu of nodemakerjs, to quickly implement the msg handler for your node.
+* modulecode - An optional template for code that belongs *outside* the node's constructor: it renders after `RED.nodes.registerType` inside the generated `module.exports = function(RED) {...}`, so it runs once when Node-RED loads the node. Use it for per-runtime setup such as `RED.httpAdmin` routes, shared timers, or singletons, which must not run once per node instance. Keep it in **your own flow** -- a template node with Field `msg.modulecode` and Syntax Highlight `javascript`, wired into the finish node next to runtimecode. Do not edit the Node Maker subflows themselves; they are shared and should stay identical to the ones in this repository.
 
 To use these optional template nodes, copy the template node and wire them into your flow *after* the **use templts** node and *before* the **finish node** to implement your node's custom behavior and functionality. 
 
 *Note: You must wire in the **use templts** node before the **template** nodes to use the templates.*
 
-If you omit them, Node Maker will use a default version of the template internally. Each of the templates cast to the msg object's properties of the same name (`msg.nodemakerhtml`, `msg.nodemakerjs`, and `runtimecode` respectively). Within each file, you will find various [mustache syntax](https://mustache.github.io/mustache.5.html) elements. These mustache elements are used to inject Node Maker's generated code and should be preserved. 
+If you omit them, Node Maker will use a default version of the template internally. Each of the templates cast to the msg object's properties of the same name (`msg.nodemakerhtml`, `msg.nodemakerjs`, `msg.runtimecode`, and `msg.modulecode` respectively). The runtimecode template is inserted *inside* the node constructor (so `node`, `config` and `RED` are available), while modulecode is inserted *after* `RED.nodes.registerType`, at module level, and therefore runs once per Node-RED load rather than once per node instance. Within each file, you will find various [mustache syntax](https://mustache.github.io/mustache.5.html) elements. These mustache elements are used to inject Node Maker's generated code and should be preserved. 
 
 Lastly, Node Maker will write the files for your node into a folder within your node_modules folder of your running Node-RED instance. By default on Linux based operating systems the location would be:
 

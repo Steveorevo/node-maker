@@ -5,4 +5,5 @@ module.exports = function(RED) {
         {{{runtimecode}}}
     }
     RED.nodes.registerType('{{node_name}}', {{node_name}});
+{{{modulecode}}}
 }
