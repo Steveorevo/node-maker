@@ -1,7 +1,7 @@
 {
     "name": "node-red-{{node_name}}",
     "version": "{{node_version}}",
-    "description": "example description",
+    "description": "{{{node_description}}}",
     "author": "{{author_name}} <{{author_email}}>",
     "license": "MIT",
     "keywords": [{{{keywords}}}],
